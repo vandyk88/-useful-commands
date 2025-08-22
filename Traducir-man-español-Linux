@@ -1,0 +1,4 @@
+# Traducir paginas man al español Linux
+  comandos para usar 
+       - sudo apt-get install manpages-es manpages-es-extra
+       - sudo dpkg-reconfigure locales
